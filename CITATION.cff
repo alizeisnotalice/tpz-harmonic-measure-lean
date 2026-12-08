@@ -5,9 +5,12 @@ type: software
 authors:
   - family-names: Peng
     given-names: Yibo
+    affiliation: "School of Mathematical Sciences, Beijing Normal University, Beijing, China"
   - family-names: Tang
     given-names: Haotian
+    affiliation: "School of Mathematical Sciences, Beijing Normal University, Beijing, China"
   - family-names: Zheng
     given-names: Zhihao
+    affiliation: "School of Physics and Astronomy, Beijing Normal University, Beijing, China"
 version: "1.0"
 repository-code: "https://github.com/alizeisnotalice/tpz-harmonic-measure-lean"

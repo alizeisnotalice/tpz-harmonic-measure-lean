@@ -8,6 +8,10 @@ project:
     - "Yibo Peng"
     - "Haotian Tang"
     - "Zhihao Zheng"
+  affiliations:
+    "Yibo Peng": "School of Mathematical Sciences, Beijing Normal University, Beijing, China"
+    "Haotian Tang": "School of Mathematical Sciences, Beijing Normal University, Beijing, China"
+    "Zhihao Zheng": "School of Physics and Astronomy, Beijing Normal University, Beijing, China"
   blueprint: "blueprint/README.md"
   theorem_map: "blueprint/THEOREMS.md"
 lean:

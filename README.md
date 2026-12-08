@@ -2,6 +2,12 @@
 
 **Yibo Peng · Haotian Tang · Zhihao Zheng** (alphabetical by family name)
 
+| Author | Affiliation |
+| --- | --- |
+| Yibo Peng | School of Mathematical Sciences, Beijing Normal University, Beijing, China |
+| Haotian Tang | School of Mathematical Sciences, Beijing Normal University, Beijing, China |
+| Zhihao Zheng | School of Physics and Astronomy, Beijing Normal University, Beijing, China |
+
 Lean 4 formalization accompanying the TPZ v1.0 manuscript (December 7, 2026). This repository contains the formal proofs of Theorems 1.1 and 1.2 and Corollary 1.3, their exact certificate, and reproduction instructions.
 
 ## Start here
@@ -42,4 +48,4 @@ The script builds the source, checks the three theorem statements and their tran
 
 ## 研究成果（中文）
 
-彭奕博、唐浩天、郑之浩（按姓氏拼音排列）。该仓库公开三条 Lean 4 主定理及复现步骤：三维调和测度的维数上界为 202/81；所有 n ≥ 3 的维数亏量统一大于约 0.382，因而严格加强 Bishop 的 ICM 上界。这些结果没有确定最优常数。
+彭奕博、唐浩天（北京师范大学数学科学学院），郑之浩（北京师范大学物理与天文学院），按姓氏拼音排列。该仓库公开三条 Lean 4 主定理及复现步骤：三维调和测度的维数上界为 202/81；所有 n ≥ 3 的维数亏量统一大于约 0.382，因而严格加强 Bishop 的 ICM 上界。这些结果没有确定最优常数。
