@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use this formalization, please cite it using the following metadata.
+title: "Heat Entropy, Green Curvature, and the Codimension of Harmonic Measure: Lean 4 formalization"
+type: software
+authors:
+  - family-names: Peng
+    given-names: Yibo
+  - family-names: Tang
+    given-names: Haotian
+  - family-names: Zheng
+    given-names: Zhihao
+version: "1.0"
+repository-code: "https://github.com/alizeisnotalice/tpz-harmonic-measure-lean"
