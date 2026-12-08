@@ -4,6 +4,13 @@
 
 Lean 4 formalization accompanying the TPZ v1.0 manuscript (December 7, 2026). This repository contains the formal proofs of Theorems 1.1 and 1.2 and Corollary 1.3, their exact certificate, and reproduction instructions.
 
+## Start here
+
+- [Proof blueprint](blueprint/README.md): the mathematical route and its main dependencies.
+- [Theorem map](blueprint/THEOREMS.md): exact manuscript-to-Lean correspondence.
+- [Formalization metadata](formalization.yaml) and [citation](CITATION.cff).
+- [Lean source and full replay instructions](formalization/README.md).
+
 ## Main results
 
 For connected open domains and interior poles with nonzero finite-exit Brownian harmonic measure in dimension $n$, let $d_n$ denote the supremum of its upper Hausdorff dimension and set $b_n=n-d_n$.

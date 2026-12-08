@@ -1,0 +1,31 @@
+# TPZ project metadata and statement correspondence.
+version: 1
+project:
+  title: "Heat Entropy, Green Curvature, and the Codimension of Harmonic Measure"
+  manuscript_version: "1.0"
+  manuscript_date: "2026-12-07"
+  authors:
+    - "Yibo Peng"
+    - "Haotian Tang"
+    - "Zhihao Zheng"
+  blueprint: "blueprint/README.md"
+  theorem_map: "blueprint/THEOREMS.md"
+lean:
+  toolchain: "leanprover/lean4:v4.36.0"
+  mathlib_revision: "fc4f59e577feb1a4956671bc04ac18aaaf8cd842"
+  package_directory: "formalization"
+  main_file: "formalization/Codimension/MainResults.lean"
+  independent_statements: "formalization/Codimension/PaperStatements.lean"
+  audit_file: "formalization/scripts/AuditMain.lean"
+  replay: "./scripts/replay.sh --require-main"
+  allowed_axioms: ["propext", "Classical.choice", "Quot.sound"]
+results:
+  - manuscript: "Theorem 1.1"
+    theorem: "Codimension.theorem11"
+    target: "Codimension.Paper.expected11"
+  - manuscript: "Theorem 1.2"
+    theorem: "Codimension.theorem12"
+    target: "Codimension.Paper.expected12"
+  - manuscript: "Corollary 1.3"
+    theorem: "Codimension.corollary13"
+    target: "Codimension.Paper.expected13"
